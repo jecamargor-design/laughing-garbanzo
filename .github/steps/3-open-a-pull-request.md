@@ -1,5 +1,13 @@
 ## Step 3: Open a pull request
 
+#### Instrucciones en español
+
+1. Selecciona **Compare & pull request** si aparece. Si no aparece, ve a **Pull requests** y selecciona **New pull request**.
+2. Comprueba que **base** sea `main` y **compare** sea `my-first-branch`, y selecciona **Create pull request**.
+3. Como título, escribe exactamente `Add my first file`.
+4. En la descripción, escribe una frase contando que creaste una rama y añadiste `PROFILE.md`. Selecciona **Create pull request**.
+5. Espera el comentario de Mona. Si algo falla, revisa el título y que la descripción no esté vacía.
+
 _Nice work making that commit! :sparkles:_
 
 Now that you have made a change to the project and created a commit, it’s time to share your proposed change through a pull request!

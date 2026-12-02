@@ -1,5 +1,12 @@
 ## Step 1: Create a branch
 
+#### Instrucciones en español
+
+1. Abre la copia de este ejercicio en otra pestaña del navegador.
+2. En tu repositorio, selecciona **Code** y abre el menú de la rama **main**.
+3. Escribe `my-first-branch` en el cuadro de búsqueda y selecciona **Create branch: my-first-branch from main**.
+4. Espera el comentario de Mona con el siguiente paso. El nombre de la rama debe coincidir exactamente.
+
 _Welcome to "Introduction to GitHub"! :wave:_
 
 **What is GitHub?**: GitHub is a collaboration platform that uses _[Git](https://docs.github.com/get-started/quickstart/github-glossary#git)_ for versioning.

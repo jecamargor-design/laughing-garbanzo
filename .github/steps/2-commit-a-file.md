@@ -1,5 +1,13 @@
 ## Step 2: Commit a file
 
+#### Instrucciones en español
+
+1. En **Code**, confirma que estás en la rama `my-first-branch`.
+2. Selecciona **Add file** y luego **Create new file**.
+3. Pon `PROFILE.md` como nombre y escribe `Welcome to my GitHub profile!` en el contenido.
+4. Selecciona **Commit changes...**, escribe `Add PROFILE.md` como mensaje y confirma con **Commit changes**.
+5. Espera el comentario de Mona con el siguiente paso. El archivo debe estar en la carpeta principal del repositorio.
+
 _You created a branch! :tada:_
 
 Creating a branch allows you to edit your project without changing the `main` branch. Now that you have a branch, it’s time to create a file and make your first commit!

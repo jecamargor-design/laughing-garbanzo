@@ -1,5 +1,12 @@
 ## Step 4: Merge your pull request
 
+#### Instrucciones en español
+
+1. En tu solicitud de cambios, selecciona **Merge pull request**. Si el botón está desactivado, espera a que terminen las comprobaciones.
+2. Selecciona **Confirm merge**.
+3. Cuando la solicitud esté combinada, puedes seleccionar **Delete branch** para borrar la rama `my-first-branch`.
+4. ¡Listo! Mona publicará un comentario para confirmar que terminaste.
+
 _Nicely done! :sunglasses:_
 
 You successfully created a pull request. Now it's time to merge it!

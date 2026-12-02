@@ -19,6 +19,10 @@ In this exercise, you will:
 3. Open a pull request
 4. Merge your pull request
 
+### ¿No sabes qué hacer?
+
+Para empezar, pulsa **Copy Exercise** abajo, espera unos 20 segundos y recarga la página. Después, sigue paso a paso las instrucciones en español que Mona publicará en los comentarios. Crearás la rama `my-first-branch`, añadirás el archivo `PROFILE.md`, abrirás una solicitud de cambios (pull request) y, al final, combinarás tus cambios (merge). No necesitas instalar nada ni escribir código. Si te atascas, responde al comentario de Mona indicando en qué paso estás.
+
 ### How to start this exercise
 
 Simply copy the exercise to your account, then give your favorite Octocat (Mona) **about 20 seconds** to prepare the first lesson, then **refresh the page**.
